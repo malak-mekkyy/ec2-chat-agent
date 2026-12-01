@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+*.pem
+*.key
+__pycache__/
+venv/
+.venv/
+.aws/
